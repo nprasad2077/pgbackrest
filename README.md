@@ -1,4 +1,4 @@
-# pgBackRest <br/> Reliable PostgreSQL Backup & Restore
+# pgBackRest Reliable PostgreSQL Backup & Restore
 
 ## Introduction
 
@@ -7,24 +7,6 @@ pgBackRest is a reliable backup and restore solution for PostgreSQL that seamles
 pgBackRest [v2.58.0](https://github.com/pgbackrest/pgbackrest/releases/tag/release/2.58.0) is the current stable release. Release notes are on the [Releases](http://www.pgbackrest.org/release.html) page.
 
 Please give us a star on [GitHub](https://github.com/pgbackrest/pgbackrest) if you like pgBackRest!
-
-## News
-
-**May 18, 2026** - [pgBackRest Will Continue!](http://www.pgbackrest.org/news.html#will-continue)
-
-**May 7, 2026** - [Maintenance Update](http://www.pgbackrest.org/news.html#maintenance-update)
-
-**April 27, 2026** - [pgBackRest Is No Longer Being Maintained](http://www.pgbackrest.org/news.html#no-longer-maintained)
-
-## Sponsors
-
-pgBackRest would not exist without sponsorship. Writing new features, fixing bugs, reviewing contributions, answering questions from the community, and maintenance all take a considerable amount of time. Please consider a [sponsorship](https://github.com/sponsors/dwsteele) if you use pgBackRest in your enterprise.
-
-Our sponsors: [AWS](https://aws.amazon.com), [Supabase](https://supabase.com), [pgEdge](https://pgedge.com), [Tiger Data](https://tigerdata.com), [Percona](https://percona.com), [Eon](https://eon.io), [Xata](https://xata.io), [Dalibo](https://dalibo.com), [Data Egret](https://dataegret.com/).
-
-We are grateful to our sponsors for investing in open-source infrastructure that benefits the entire PostgreSQL community.
-
-Past sponsors: [Crunchy Data](https://crunchydata.com), [Resonate](https://resonate.com).
 
 ## Features
 
